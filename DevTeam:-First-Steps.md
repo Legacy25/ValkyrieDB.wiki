@@ -1,0 +1,11 @@
+
+Dump all the resources you think will be helpful here.
+
+[Thomas Neumann's HyperDB paper](http://www.vldb.org/pvldb/vol4/p539-neumann.pdf)
+
+[LLVM Tutorial](http://llvm.org/docs/tutorial/)
+
+[Toy Grammar Bytecode Generator (505 Assignment)](https://github.com/Legacy25/Bytecode-Generator)
+
+[Team Mushroom Cloud's CSE 562 implementation](https://github.com/Legacy25/SQL-Parser)
+
