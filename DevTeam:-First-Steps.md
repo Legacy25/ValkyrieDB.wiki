@@ -11,4 +11,4 @@ Dump all the resources you think will be helpful here.
 
 [Team Orchid CSE 562](https://github.com/ladangol/OrchidCSE562)
 
-[Team O(1) Implementation](https://github.com/CodingSage/O-1)
+[Team O(1) 's CSE 562 Implementation](https://github.com/CodingSage/O-1)
