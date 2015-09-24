@@ -15,4 +15,6 @@ Dump all the resources you think will be helpful here.
 
 [LLVM IR Builder](https://github.com/rwl/ir-builder)
 
+[Slides](https://drive.google.com/drive/u/1/folders/0B03uNva000NiY3V1blF1V3pEbjA)
+
 [IR Explanation IBM](http://www.ibm.com/developerworks/library/os-createcompilerllvm1/)
