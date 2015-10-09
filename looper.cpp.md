@@ -31,8 +31,8 @@ int main(){
     Function *mainFunc = Function::Create(mainType, Function::ExternalLinkage, "main", module);
 
     // Declare printf
-    std::vector<Type *> printfArgsTypes({Type::getInt8PtrTy(context), Type::getInt32PtrTy(context)});
-    FunctionType *printfType = FunctionType::get(builder.getInt32Ty(), printfArgsTypes, false);
+    std::vector<Type *> printfArgsTypes({Type::getInt8PtrTy(context)});
+    FunctionType *printfType = FunctionType::get(builder.getInt32Ty(), printfArgsTypes, true);
     Constant *printfFunc = module->getOrInsertFunction("printf", printfType);
     Constant *conArray = module->getOrInsertGlobal("array", ArrayType::get(intType, 5));
 
